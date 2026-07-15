@@ -1313,4 +1313,3 @@ with st.sidebar:
     st.caption("Built with XGBoost + Streamlit")
 
 PAGES[st.session_state["nav_page"]]()
-
