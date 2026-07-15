@@ -1,0 +1,601 @@
+provider_id,provider_name,npi_number,specialty,provider_type,state,years_active,network_status,avg_monthly_claim_volume,prior_audit_flags
+PRV100000,Allison Hill,3218196001,Chiropractic,Individual,CA,3,In-Network,75,0
+PRV100001,Hall PLC,0838637940,Internal Medicine,Facility,OH,7,In-Network,3,0
+PRV100002,Wolfe LLC,4235116155,Cardiology,Group Practice,NY,8,In-Network,62,0
+PRV100003,Renee Blair,8161849593,Pain Management,Individual,CA,2,In-Network,36,0
+PRV100004,Amber Perez,4131647525,Chiropractic,Individual,MI,7,Out-of-Network,77,0
+PRV100005,Michael Miles,1928327648,Physical Therapy,Individual,IL,16,In-Network,35,0
+PRV100006,Cohen Inc,3056413953,Dermatology,Group Practice,TX,1,In-Network,71,0
+PRV100007,Jennifer Rocha,7242388496,Internal Medicine,Individual,CA,5,Out-of-Network,39,0
+PRV100008,"Ross, Robinson and Bright",8710122691,Cardiology,Group Practice,NY,16,In-Network,68,1
+PRV100009,Kyle Mcdonald,4801845146,DME Supplier,Individual,IL,8,In-Network,76,1
+PRV100010,Aaron Bowen,4828148932,Internal Medicine,Individual,MI,5,In-Network,79,1
+PRV100011,Farmer-Ryan,8095701543,Cardiology,Facility,MI,20,Out-of-Network,33,2
+PRV100012,Shawn Arroyo,1718227824,Dermatology,Individual,NY,1,In-Network,57,0
+PRV100013,Lisa Brandt,8346578713,Radiology,Individual,IL,10,In-Network,32,0
+PRV100014,George Chapman,3930103105,Orthopedics,Individual,TX,9,In-Network,67,1
+PRV100015,Palmer LLC,7382997376,Pain Management,Group Practice,GA,15,In-Network,28,2
+PRV100016,Brent Jordan,6670106513,Psychiatry,Individual,OH,15,In-Network,40,0
+PRV100017,Joshua Taylor,2473178108,Pain Management,Individual,NY,16,In-Network,50,1
+PRV100018,Novak and Sons,2677360260,Psychiatry,Group Practice,CA,2,In-Network,55,0
+PRV100019,Mrs. Rachel Gibson,6872343098,Physical Therapy,Individual,GA,12,In-Network,8,1
+PRV100020,Adkins Inc,0978820812,Physical Therapy,Group Practice,PA,5,In-Network,73,0
+PRV100021,Barry Hensley,6193990916,Psychiatry,Individual,IL,4,Out-of-Network,69,0
+PRV100022,"Silva, Mills and Donovan",3534624751,Orthopedics,Group Practice,TX,1,In-Network,40,3
+PRV100023,Marc Hart,1183842513,Podiatry,Individual,NC,10,Out-of-Network,68,1
+PRV100024,Christopher Bass,4980841241,DME Supplier,Individual,CA,15,In-Network,20,0
+PRV100025,Natalie Moore,4935348740,Dermatology,Individual,CA,13,In-Network,16,3
+PRV100026,Jeff Hill,0524278680,DME Supplier,Individual,OH,14,In-Network,67,0
+PRV100027,Jones Ltd,2805982620,Chiropractic,Group Practice,IL,10,In-Network,47,1
+PRV100028,Steven Flynn,0533158692,Psychiatry,Individual,IL,21,In-Network,100,0
+PRV100029,Hancock and Sons,6025634216,Cardiology,Facility,CA,1,In-Network,41,3
+PRV100030,Shannon Walker,7543303654,Internal Medicine,Individual,NY,7,In-Network,72,1
+PRV100031,Rasmussen LLC,5868501429,Orthopedics,Group Practice,CA,1,In-Network,68,0
+PRV100032,Deborah Rodriguez,6556981693,Cardiology,Individual,CA,1,In-Network,84,0
+PRV100033,Williams-Graham,8835615951,Dermatology,Group Practice,OH,19,In-Network,26,0
+PRV100034,"Mccullough, Hunter and Estrada",5648236629,Radiology,Facility,PA,1,In-Network,47,2
+PRV100035,Jennifer Bass,4436995777,Pain Management,Individual,PA,12,In-Network,70,0
+PRV100036,"Lewis, Kennedy and Santana",2148951343,Psychiatry,Group Practice,NY,13,In-Network,23,1
+PRV100037,Brittany Williams,7917693676,Chiropractic,Individual,OH,6,Out-of-Network,31,0
+PRV100038,Hernandez Ltd,0163287083,Podiatry,Facility,CA,20,In-Network,41,0
+PRV100039,Bryant Group,8895798687,Home Health,Group Practice,FL,1,In-Network,65,0
+PRV100040,Natasha Wells,4348734714,DME Supplier,Individual,NY,11,In-Network,35,1
+PRV100041,George Orozco,1223623166,Pain Management,Individual,NC,12,In-Network,51,1
+PRV100042,John Brown,6690967054,Dermatology,Individual,OH,5,In-Network,40,0
+PRV100043,Sarah Ashley,6889373467,Chiropractic,Individual,MI,6,In-Network,68,1
+PRV100044,George Shelton,6272980699,Cardiology,Individual,PA,8,Out-of-Network,74,0
+PRV100045,"Johnson, Day and Taylor",7204653755,Internal Medicine,Group Practice,NY,11,In-Network,21,1
+PRV100046,Jamie Walton,6417080531,Internal Medicine,Individual,PA,26,In-Network,29,0
+PRV100047,"Williams, Johnson and Wright",0923271937,Dermatology,Facility,OH,1,In-Network,89,2
+PRV100048,Pamela Jackson,9124190496,Physical Therapy,Individual,NY,19,Out-of-Network,85,2
+PRV100049,Miguel Jones,3149190586,Home Health,Individual,PA,10,Out-of-Network,54,1
+PRV100050,Andrea Holland,0671657262,Cardiology,Individual,NC,1,In-Network,35,1
+PRV100051,Tracie Nelson,8776945314,Dermatology,Individual,NC,12,In-Network,36,3
+PRV100052,Dana Marshall,9650752735,Pain Management,Individual,OH,1,In-Network,3,1
+PRV100053,Peterson-Beard,4808313678,Pain Management,Facility,NY,10,In-Network,57,1
+PRV100054,Melissa Brewer,7701436349,Podiatry,Individual,MI,3,In-Network,35,0
+PRV100055,Juan Cooper,8557444313,DME Supplier,Individual,OH,7,In-Network,13,0
+PRV100056,Patrick Tapia,2337498941,Podiatry,Individual,IL,10,In-Network,26,0
+PRV100057,Elizabeth Ward,4082400842,Dermatology,Individual,IL,9,In-Network,37,0
+PRV100058,"Oneill, Henry and Salas",9477752047,Dermatology,Group Practice,PA,11,In-Network,3,0
+PRV100059,Austin Vasquez,9022941318,Cardiology,Individual,FL,6,In-Network,71,0
+PRV100060,Lisa Gibbs,3867749649,DME Supplier,Individual,NC,27,In-Network,24,2
+PRV100061,"Brown, Choi and Garcia",3341232812,Physical Therapy,Facility,TX,1,In-Network,30,0
+PRV100062,Jerry Wheeler,4034471349,Physical Therapy,Individual,FL,1,Out-of-Network,42,1
+PRV100063,Taylor Coleman,8324210249,Chiropractic,Individual,FL,14,In-Network,22,0
+PRV100064,Laura Roberts,1746488771,Chiropractic,Individual,GA,1,In-Network,3,0
+PRV100065,Stacy Navarro,9401399049,Home Health,Individual,CA,9,In-Network,67,1
+PRV100066,Peter Ruiz,7429671756,Dermatology,Individual,GA,1,Out-of-Network,47,0
+PRV100067,Morris-Garcia,2567468071,Home Health,Group Practice,NC,19,In-Network,32,2
+PRV100068,Frank Cordova,6808760385,DME Supplier,Individual,OH,9,In-Network,3,2
+PRV100069,"Avila, Garrett and Wolf",3482477109,DME Supplier,Facility,TX,16,Out-of-Network,79,0
+PRV100070,Mckinney LLC,8086131712,Chiropractic,Group Practice,CA,17,In-Network,20,0
+PRV100071,Cantu-Carter,4677378263,Chiropractic,Group Practice,MI,14,In-Network,15,0
+PRV100072,Katie Suarez,1465840449,Orthopedics,Individual,PA,17,In-Network,53,0
+PRV100073,"Duarte, Burns and Hernandez",8755886753,Physical Therapy,Facility,OH,1,In-Network,11,1
+PRV100074,"Allen, Reyes and Chase",6057662702,Dermatology,Facility,FL,11,In-Network,59,1
+PRV100075,"Sanford, Rivera and Garcia",7187026217,Radiology,Group Practice,TX,4,Out-of-Network,77,0
+PRV100076,Deborah Hanson,6158657809,Podiatry,Individual,OH,18,In-Network,3,0
+PRV100077,Mark Mccall,3161172400,DME Supplier,Individual,FL,8,In-Network,36,2
+PRV100078,Flynn-Carter,5623869222,DME Supplier,Group Practice,CA,3,Out-of-Network,40,1
+PRV100079,Seth Harvey,3792374740,Chiropractic,Individual,OH,5,Out-of-Network,11,1
+PRV100080,Julie Roberts,8217594647,Chiropractic,Individual,MI,1,In-Network,37,0
+PRV100081,Christina Cruz,7136959440,Home Health,Individual,NY,3,In-Network,83,0
+PRV100082,Mary Hill,9097439533,Pain Management,Individual,PA,11,In-Network,38,1
+PRV100083,"King, Campos and Saunders",2104709521,Pain Management,Group Practice,MI,22,In-Network,97,1
+PRV100084,Erin Perry,3285884247,DME Supplier,Individual,TX,20,In-Network,3,0
+PRV100085,Francis-Morgan,1712368516,Home Health,Facility,PA,7,Out-of-Network,49,0
+PRV100086,Joshua Gibson,4965137098,Radiology,Individual,TX,26,In-Network,48,0
+PRV100087,Herman-Walker,1746120047,Physical Therapy,Facility,PA,12,In-Network,59,0
+PRV100088,David Medina,6758692617,Orthopedics,Individual,NY,22,In-Network,69,1
+PRV100089,Teresa Ramirez,5377351585,Internal Medicine,Individual,NY,8,In-Network,21,1
+PRV100090,Sanders and Sons,1713900532,Home Health,Group Practice,CA,25,Out-of-Network,3,0
+PRV100091,"Harris, Gallegos and Spencer",9335290422,Physical Therapy,Group Practice,NC,19,In-Network,98,0
+PRV100092,Rebecca Rodriguez,0205395024,Physical Therapy,Individual,MI,14,In-Network,79,1
+PRV100093,Martinez Group,8117758917,Pain Management,Facility,FL,1,In-Network,63,0
+PRV100094,"Walker, Gilbert and Acosta",8470076617,Chiropractic,Group Practice,NC,10,In-Network,12,1
+PRV100095,"Browning, Jones and Miller",9212499856,DME Supplier,Facility,FL,18,Out-of-Network,3,0
+PRV100096,Kerry Chavez DDS,1183673657,Orthopedics,Individual,MI,14,In-Network,88,0
+PRV100097,Nicholas Edwards,5452711116,Home Health,Individual,GA,12,In-Network,47,1
+PRV100098,Garner LLC,2809885165,Cardiology,Facility,MI,18,In-Network,3,2
+PRV100099,"Pugh, Henderson and Moon",0494519832,Podiatry,Group Practice,NY,1,In-Network,43,0
+PRV100100,Courtney Rodriguez,8514936899,Podiatry,Individual,OH,12,In-Network,49,1
+PRV100101,"Day, Johnson and Hickman",4024455022,Dermatology,Group Practice,PA,14,In-Network,87,1
+PRV100102,"Sandoval, Jones and Figueroa",0183667525,Radiology,Group Practice,MI,7,In-Network,19,0
+PRV100103,Griffith-Frank,9910229014,Radiology,Facility,CA,12,In-Network,3,0
+PRV100104,Stanley-Tucker,7643815614,Cardiology,Group Practice,NY,5,In-Network,81,0
+PRV100105,Leslie Rose,4036900343,Physical Therapy,Individual,PA,13,In-Network,69,0
+PRV100106,Duran LLC,5107622683,Internal Medicine,Group Practice,IL,14,In-Network,39,1
+PRV100107,Sandra Drake,1606071596,DME Supplier,Individual,NY,12,In-Network,69,0
+PRV100108,"Sullivan, Bowman and Roberts",6052975161,Home Health,Facility,NY,1,In-Network,52,0
+PRV100109,Graham Group,8164535218,Internal Medicine,Facility,CA,22,In-Network,77,1
+PRV100110,Kerry Lee,5523124329,Podiatry,Individual,TX,3,In-Network,91,3
+PRV100111,Wolf Ltd,1277997995,Cardiology,Group Practice,CA,10,In-Network,78,0
+PRV100112,Lori Hernandez,1774490581,Internal Medicine,Individual,PA,20,Out-of-Network,71,1
+PRV100113,Jesse Brown,4119986798,Physical Therapy,Individual,MI,9,In-Network,55,0
+PRV100114,"Huang, Cole and Pacheco",3597820715,Cardiology,Group Practice,OH,14,Out-of-Network,14,2
+PRV100115,Mrs. Maria Williams,7788925546,Chiropractic,Individual,NC,10,In-Network,70,0
+PRV100116,George Harper,5151864492,Cardiology,Individual,MI,6,In-Network,44,2
+PRV100117,Kevin Thomas,5462914865,Pain Management,Individual,IL,7,In-Network,51,0
+PRV100118,Meagan Calderon,8168505423,Home Health,Individual,NC,1,In-Network,30,0
+PRV100119,Ralph Lee,2214188805,Cardiology,Individual,NC,7,In-Network,84,2
+PRV100120,Lisa Harper,2229270653,Dermatology,Individual,NY,12,In-Network,14,0
+PRV100121,Bishop-Goodwin,7383473597,Physical Therapy,Group Practice,CA,7,In-Network,61,0
+PRV100122,Douglas Reyes,8623924075,Chiropractic,Individual,GA,9,Out-of-Network,92,0
+PRV100123,"Villa, Dawson and Black",1412478261,Psychiatry,Facility,GA,1,In-Network,27,3
+PRV100124,Velasquez LLC,0606853615,Dermatology,Group Practice,NC,13,Out-of-Network,36,0
+PRV100125,Johnson Inc,5220472779,Podiatry,Facility,TX,16,In-Network,78,0
+PRV100126,Bobby Scott,2898614341,Chiropractic,Individual,CA,6,Out-of-Network,74,0
+PRV100127,Jason Bauer,7117980893,Internal Medicine,Individual,GA,7,In-Network,70,0
+PRV100128,Doris Smith,5396218518,Podiatry,Individual,PA,19,Out-of-Network,42,0
+PRV100129,Rachel Romero,0670654051,Physical Therapy,Individual,NY,10,Out-of-Network,49,0
+PRV100130,Allen-Sandoval,1952058527,Cardiology,Facility,NY,14,In-Network,78,0
+PRV100131,Mrs. Catherine Taylor,7043030548,DME Supplier,Individual,NC,3,In-Network,44,0
+PRV100132,Hays-Daniels,4034505415,Pain Management,Group Practice,GA,25,Out-of-Network,64,0
+PRV100133,James Gonzales,6527758416,Pain Management,Individual,OH,2,In-Network,54,1
+PRV100134,Jordan and Sons,8451154479,Radiology,Group Practice,NY,13,In-Network,36,1
+PRV100135,"Simmons, Norris and Bell",0596401658,Physical Therapy,Group Practice,NC,20,In-Network,18,0
+PRV100136,Meghan Cisneros,2970213556,DME Supplier,Individual,CA,21,In-Network,24,0
+PRV100137,Amanda Hernandez,7557192856,Internal Medicine,Individual,MI,26,Out-of-Network,88,0
+PRV100138,Donald Horne,0278681447,Internal Medicine,Individual,CA,1,In-Network,67,0
+PRV100139,Logan Benson,7312172715,Cardiology,Individual,FL,12,Out-of-Network,74,0
+PRV100140,Michelle Pierce,4422583132,Dermatology,Individual,NC,6,In-Network,61,0
+PRV100141,Johnny Ward,9578291146,Radiology,Individual,NY,4,In-Network,51,1
+PRV100142,Dr. Kelly Hammond DVM,1251778528,Dermatology,Individual,TX,20,In-Network,59,0
+PRV100143,Catherine Burch,6801824225,Pain Management,Individual,GA,1,Out-of-Network,36,0
+PRV100144,"Perez, Meza and Stone",4143842498,Internal Medicine,Group Practice,GA,19,In-Network,34,0
+PRV100145,Martin Vargas,9229959001,Orthopedics,Individual,NC,14,In-Network,42,0
+PRV100146,Fry PLC,4396907844,Orthopedics,Facility,GA,29,In-Network,54,0
+PRV100147,Sanchez-Aguirre,6471027677,Podiatry,Group Practice,MI,7,In-Network,52,0
+PRV100148,Peterson and Sons,5556258815,Chiropractic,Facility,NC,1,In-Network,95,1
+PRV100149,Bryan Cole,2104696325,Pain Management,Individual,NY,13,In-Network,17,0
+PRV100150,Michelle Lee,2787747016,Orthopedics,Individual,NY,11,In-Network,12,0
+PRV100151,"Bryant, Allen and Aguilar",0047974801,Internal Medicine,Facility,IL,8,Out-of-Network,29,0
+PRV100152,Anderson-Baker,5650609835,Podiatry,Group Practice,MI,13,In-Network,19,1
+PRV100153,Angel Gordon,8499121655,Internal Medicine,Individual,PA,1,In-Network,31,1
+PRV100154,"Mcmillan, Fischer and Gonzalez",8680002578,Internal Medicine,Facility,TX,19,Out-of-Network,61,0
+PRV100155,Larry Robertson,5952694958,Home Health,Individual,NC,4,Out-of-Network,25,2
+PRV100156,Kim Erickson,4705516940,DME Supplier,Individual,MI,14,In-Network,46,0
+PRV100157,"Wells, Coffey and Patton",9930972896,Pain Management,Facility,TX,14,In-Network,90,1
+PRV100158,Michael Johnson,1307562636,DME Supplier,Individual,CA,19,In-Network,28,0
+PRV100159,Lisa Ruiz,0283857865,Pain Management,Individual,CA,8,In-Network,73,2
+PRV100160,Julia Patel,8549733484,Home Health,Individual,CA,1,In-Network,71,0
+PRV100161,William Evans,4375758441,Chiropractic,Individual,NY,16,In-Network,3,0
+PRV100162,Kimberly Huang,6524041574,Dermatology,Individual,CA,12,In-Network,9,0
+PRV100163,Cindy Clayton,4842199330,Home Health,Individual,NY,10,In-Network,24,0
+PRV100164,"Stein, Perez and Hall",1657120826,Home Health,Group Practice,IL,18,In-Network,67,1
+PRV100165,"Donovan, Johns and Woods",3454019380,Internal Medicine,Group Practice,IL,13,In-Network,38,0
+PRV100166,Carrie Khan,2067240049,Physical Therapy,Individual,GA,11,In-Network,13,0
+PRV100167,Tanya Rogers,7887287431,Chiropractic,Individual,IL,14,In-Network,63,0
+PRV100168,Nicholas Wong,2054932966,Home Health,Individual,MI,20,In-Network,88,1
+PRV100169,"Murphy, Morales and Davis",2753046374,Psychiatry,Group Practice,OH,23,In-Network,13,0
+PRV100170,Elizabeth Sharp,0453017426,Cardiology,Individual,PA,1,In-Network,54,0
+PRV100171,"Shaw, Jacobson and Padilla",4145933272,Cardiology,Group Practice,OH,12,Out-of-Network,54,3
+PRV100172,Adkins-Obrien,6878339187,Dermatology,Facility,FL,11,In-Network,82,0
+PRV100173,"Padilla, Miller and Elliott",0883982258,Chiropractic,Group Practice,OH,11,In-Network,54,0
+PRV100174,Wilson-Harris,9718707286,Radiology,Group Practice,PA,17,In-Network,83,1
+PRV100175,Anthony Ford,4064039106,Physical Therapy,Individual,TX,8,In-Network,3,1
+PRV100176,Arthur Mcknight,1704622656,Radiology,Individual,IL,3,In-Network,3,0
+PRV100177,Kane-Knox,6182512868,Home Health,Group Practice,CA,1,In-Network,111,0
+PRV100178,William Davenport,0478686337,Physical Therapy,Individual,MI,8,In-Network,44,1
+PRV100179,Donald Pineda,1069033119,Cardiology,Individual,MI,20,In-Network,32,1
+PRV100180,Kyle Warner,0306738302,Orthopedics,Individual,FL,4,In-Network,62,1
+PRV100181,Donna Cabrera,9599534283,Psychiatry,Individual,CA,19,In-Network,55,0
+PRV100182,Donald Hawkins,9268705685,Cardiology,Individual,PA,11,In-Network,39,0
+PRV100183,Jennifer Evans,2873342708,Orthopedics,Individual,FL,20,In-Network,55,1
+PRV100184,Jason Moreno,6343517518,Radiology,Individual,MI,3,In-Network,18,0
+PRV100185,"Calderon, Williams and Bennett",9901398373,Podiatry,Facility,OH,5,In-Network,29,0
+PRV100186,Felicia Krueger,0331739363,Home Health,Individual,MI,10,Out-of-Network,52,1
+PRV100187,"Morris, Campbell and Owens",5445877175,Internal Medicine,Group Practice,MI,11,Out-of-Network,11,1
+PRV100188,Wood Group,0932048996,Orthopedics,Group Practice,CA,14,In-Network,22,0
+PRV100189,Hernandez-Rivera,6937854777,Pain Management,Facility,OH,5,In-Network,56,0
+PRV100190,Robert Jackson,8728080100,Physical Therapy,Individual,CA,23,In-Network,3,0
+PRV100191,Taylor-Mccoy,1203875099,Podiatry,Group Practice,MI,3,In-Network,26,0
+PRV100192,Mary Smith,8860084840,Pain Management,Individual,OH,15,In-Network,54,3
+PRV100193,"Li, Craig and Drake",2118233984,Orthopedics,Group Practice,IL,10,In-Network,53,0
+PRV100194,Adams-Sanders,5679334101,Cardiology,Group Practice,PA,5,In-Network,31,1
+PRV100195,Gray-Tran,0021765918,Cardiology,Facility,OH,19,In-Network,28,2
+PRV100196,Hall Ltd,9740148902,DME Supplier,Facility,NC,7,In-Network,42,2
+PRV100197,Smith-Clark,2614293968,Orthopedics,Facility,TX,14,In-Network,45,0
+PRV100198,Perry Taylor,1850163159,Physical Therapy,Individual,GA,9,In-Network,14,0
+PRV100199,Tina Sanders,5047735866,Orthopedics,Individual,TX,18,Out-of-Network,61,0
+PRV100200,Frazier Ltd,6194311426,Internal Medicine,Group Practice,PA,5,In-Network,81,0
+PRV100201,Madison Singh,5511047541,Pain Management,Individual,OH,21,Out-of-Network,31,1
+PRV100202,Cody Cole,8861015819,Pain Management,Individual,NC,12,Out-of-Network,14,1
+PRV100203,Erika Cruz,4661839826,DME Supplier,Individual,GA,6,In-Network,53,2
+PRV100204,Taylor LLC,4721264647,DME Supplier,Group Practice,TX,15,In-Network,28,0
+PRV100205,Ward and Sons,7993712406,Physical Therapy,Group Practice,CA,10,Out-of-Network,71,2
+PRV100206,Manuel Brock,5756924593,Podiatry,Individual,FL,7,Out-of-Network,44,0
+PRV100207,Christopher Sanders,5479356465,DME Supplier,Individual,TX,8,In-Network,73,1
+PRV100208,Frederick and Sons,9828073741,Psychiatry,Facility,IL,22,In-Network,22,0
+PRV100209,Chambers-Taylor,4342661797,DME Supplier,Group Practice,FL,11,In-Network,3,0
+PRV100210,Kimberly Mclean,6805891135,Dermatology,Individual,FL,15,In-Network,94,1
+PRV100211,Lonnie Hart,6561014388,Internal Medicine,Individual,OH,16,In-Network,46,1
+PRV100212,"Carpenter, Johnston and Griffin",6798250714,Psychiatry,Group Practice,TX,22,In-Network,38,0
+PRV100213,Vernon Wilson,2545738757,Psychiatry,Individual,NY,1,In-Network,35,0
+PRV100214,Kim Ltd,7514010512,Chiropractic,Group Practice,NY,5,In-Network,22,0
+PRV100215,Natalie Black,8258673622,Chiropractic,Individual,CA,10,In-Network,53,0
+PRV100216,"Sandoval, Foster and Mclaughlin",3796603341,Psychiatry,Group Practice,MI,14,In-Network,23,0
+PRV100217,Rebecca Herrera,5537147859,Dermatology,Individual,IL,13,In-Network,38,0
+PRV100218,Carr-Matthews,5579249912,Podiatry,Facility,FL,6,In-Network,51,0
+PRV100219,Wilson-Torres,2528669296,Cardiology,Facility,FL,16,In-Network,41,0
+PRV100220,Lopez-Reid,2827422579,Pain Management,Group Practice,GA,1,In-Network,100,2
+PRV100221,Ian Smith,2368876767,Internal Medicine,Individual,FL,5,In-Network,68,2
+PRV100222,Bradley Johnson DDS,4043842797,Podiatry,Individual,PA,1,In-Network,16,0
+PRV100223,Ashley Wilson,8580783613,Dermatology,Individual,NY,7,In-Network,73,0
+PRV100224,Zachary Cole,5171339596,Orthopedics,Individual,FL,22,In-Network,45,0
+PRV100225,Jensen and Sons,3095849825,Podiatry,Facility,CA,7,In-Network,61,0
+PRV100226,Eileen Armstrong,8126042232,Dermatology,Individual,TX,8,Out-of-Network,41,1
+PRV100227,Sandra Juarez,6729466711,Radiology,Individual,NY,14,In-Network,38,0
+PRV100228,Paul Neal,5775901751,Cardiology,Individual,NC,19,In-Network,12,0
+PRV100229,Jennifer Donaldson,3745458929,Psychiatry,Individual,OH,12,In-Network,103,0
+PRV100230,Rachel Shannon,0017012770,Cardiology,Individual,NY,10,In-Network,98,0
+PRV100231,Harris-Barker,2424154152,Internal Medicine,Group Practice,NY,12,In-Network,44,1
+PRV100232,Mario Barber,3611037129,Dermatology,Individual,PA,4,In-Network,139,2
+PRV100233,Stone Group,0051627136,Orthopedics,Group Practice,CA,13,Out-of-Network,38,0
+PRV100234,Cross Inc,1554262218,Orthopedics,Facility,PA,15,In-Network,15,1
+PRV100235,"Smith, Santos and Alexander",3269731121,Chiropractic,Group Practice,MI,1,In-Network,69,3
+PRV100236,"Blair, Bell and Jordan",2341389994,Dermatology,Group Practice,MI,16,In-Network,3,0
+PRV100237,Melissa Abbott,4389836403,Psychiatry,Individual,TX,1,In-Network,31,1
+PRV100238,Brian Porter MD,8055269658,Physical Therapy,Individual,OH,9,In-Network,21,0
+PRV100239,"Thompson, Ruiz and Archer",1091043006,Pain Management,Group Practice,IL,4,Out-of-Network,47,0
+PRV100240,"Mitchell, Marquez and Wang",6618892414,Orthopedics,Group Practice,TX,11,In-Network,99,0
+PRV100241,Thomas Mccann,2856914630,Physical Therapy,Individual,IL,19,In-Network,56,1
+PRV100242,Tim Wilson,9904210202,Dermatology,Individual,PA,7,In-Network,26,0
+PRV100243,Gregory Holmes PhD,4252410564,Podiatry,Individual,PA,11,In-Network,30,0
+PRV100244,"Brown, Joseph and Ray",1778507925,Dermatology,Group Practice,IL,17,Out-of-Network,43,0
+PRV100245,Raymond Shannon,1380003075,DME Supplier,Individual,CA,24,In-Network,51,3
+PRV100246,Mora-White,0863536541,Dermatology,Group Practice,IL,9,In-Network,28,0
+PRV100247,Barbara Nunez,0238061744,Cardiology,Individual,OH,2,In-Network,33,0
+PRV100248,Miller-Bryant,5349493759,Internal Medicine,Facility,GA,25,In-Network,77,1
+PRV100249,Yolanda Parsons,8320603850,Internal Medicine,Individual,MI,1,In-Network,46,0
+PRV100250,April Sandoval,4138367024,DME Supplier,Individual,NY,3,Out-of-Network,42,0
+PRV100251,Thomas Merritt,8657191826,Psychiatry,Individual,GA,11,Out-of-Network,37,3
+PRV100252,Keith Graham,2344565574,Physical Therapy,Individual,PA,12,In-Network,74,1
+PRV100253,Jones and Sons,2912127756,Home Health,Facility,PA,1,Out-of-Network,41,0
+PRV100254,Herrera and Sons,7474112490,Chiropractic,Group Practice,CA,1,In-Network,25,0
+PRV100255,Scott Hernandez,3568044206,Podiatry,Individual,OH,6,In-Network,9,1
+PRV100256,Kristi Pierce,1712100323,DME Supplier,Individual,OH,16,Out-of-Network,19,0
+PRV100257,Jacqueline Mccoy,1994101372,Chiropractic,Individual,GA,25,Out-of-Network,70,0
+PRV100258,Ryan Lamb,1070296670,Psychiatry,Individual,GA,6,In-Network,32,0
+PRV100259,Vega-Thompson,3244720999,Podiatry,Facility,OH,15,In-Network,49,0
+PRV100260,Edward Jenkins,8701462638,DME Supplier,Individual,FL,11,In-Network,99,0
+PRV100261,Zachary Stephens,0657875985,Cardiology,Individual,GA,9,In-Network,63,0
+PRV100262,Christopher Flores,3040785932,Chiropractic,Individual,GA,9,In-Network,31,0
+PRV100263,Matthew Adams,0396522395,Chiropractic,Individual,FL,10,In-Network,25,1
+PRV100264,Melissa Sloan,0599293784,Home Health,Individual,IL,20,In-Network,86,0
+PRV100265,Andrew Brown,9308705932,Orthopedics,Individual,GA,2,In-Network,32,0
+PRV100266,Love-Sellers,5002921851,DME Supplier,Facility,TX,15,In-Network,39,1
+PRV100267,Bush-Bates,9154522675,Orthopedics,Group Practice,OH,17,In-Network,34,0
+PRV100268,Wayne Steele,9539264422,Cardiology,Individual,GA,14,In-Network,76,1
+PRV100269,"Smith, Miles and Berry",9029593917,Home Health,Group Practice,IL,16,In-Network,55,0
+PRV100270,Patrick Young,5215704331,Chiropractic,Individual,PA,7,In-Network,14,0
+PRV100271,Richard Le,0676267658,Radiology,Individual,NC,5,In-Network,80,0
+PRV100272,Garcia-Mendoza,9327104054,Radiology,Group Practice,NY,4,In-Network,97,1
+PRV100273,Angela Jackson,6218159970,DME Supplier,Individual,NC,17,In-Network,64,1
+PRV100274,Matthew Lawson,6201533688,Podiatry,Individual,FL,1,In-Network,77,0
+PRV100275,Douglas Young,0698720506,Chiropractic,Individual,CA,17,Out-of-Network,6,1
+PRV100276,Phillips Ltd,9731032417,Orthopedics,Facility,MI,2,Out-of-Network,58,1
+PRV100277,Parker Group,7741862565,Chiropractic,Group Practice,IL,7,In-Network,99,1
+PRV100278,Griffin LLC,7743490211,Psychiatry,Facility,CA,11,In-Network,11,1
+PRV100279,"Cooper, Weaver and Arellano",9380686879,Cardiology,Facility,OH,3,In-Network,47,1
+PRV100280,Karen Miller,0898992172,Cardiology,Individual,NY,6,In-Network,23,1
+PRV100281,Carol Lewis,3206163294,Pain Management,Individual,TX,17,In-Network,78,0
+PRV100282,Nicholas Aguirre,1686854870,Internal Medicine,Individual,NY,21,In-Network,5,0
+PRV100283,"Dean, Mills and Barnes",6229991191,Radiology,Facility,IL,11,In-Network,20,1
+PRV100284,Sharon Beard,6467997024,Physical Therapy,Individual,NC,6,In-Network,28,0
+PRV100285,Thomas-Franklin,6065307450,Dermatology,Group Practice,IL,9,In-Network,80,0
+PRV100286,Roth-Turner,4713247546,Cardiology,Group Practice,GA,18,In-Network,61,0
+PRV100287,Ann Alexander,6785082148,Radiology,Individual,GA,13,In-Network,62,1
+PRV100288,Richard Warren,9023303070,Cardiology,Individual,FL,10,Out-of-Network,19,0
+PRV100289,Bush-Hill,7861035797,Chiropractic,Group Practice,TX,10,Out-of-Network,97,0
+PRV100290,Horne Group,9855241406,Physical Therapy,Group Practice,GA,20,In-Network,24,0
+PRV100291,Scott Chan,3333468007,Cardiology,Individual,FL,4,In-Network,59,0
+PRV100292,Holland PLC,0349446657,Podiatry,Facility,MI,14,In-Network,65,1
+PRV100293,Robinson-Turner,8969108589,Radiology,Group Practice,TX,9,In-Network,4,1
+PRV100294,"Campbell, Cohen and Olson",5454443283,DME Supplier,Group Practice,NY,15,In-Network,70,0
+PRV100295,Renee Lang,9652074466,Physical Therapy,Individual,NC,6,In-Network,33,1
+PRV100296,Andrew Erickson,9353875842,Pain Management,Individual,NC,14,Out-of-Network,54,0
+PRV100297,Sherri White,1724825135,Chiropractic,Individual,MI,31,In-Network,61,2
+PRV100298,Seth Fisher,5549471709,DME Supplier,Individual,IL,15,Out-of-Network,3,0
+PRV100299,"Blackburn, Jones and Preston",8168460223,Psychiatry,Facility,NC,17,Out-of-Network,11,1
+PRV100300,Ortiz-Hudson,7252175250,Home Health,Group Practice,MI,8,In-Network,72,0
+PRV100301,Donald Juarez,2927129666,Dermatology,Individual,MI,9,In-Network,3,0
+PRV100302,John Smith,8350583003,Radiology,Individual,FL,1,In-Network,107,0
+PRV100303,Shawn Collins,1689421044,Podiatry,Individual,NC,18,In-Network,37,1
+PRV100304,Luna-Carlson,5625753260,Radiology,Group Practice,OH,8,In-Network,6,0
+PRV100305,Nicholas Anderson,0982150648,Cardiology,Individual,OH,8,In-Network,11,0
+PRV100306,Linda Williams,1001676184,DME Supplier,Individual,NC,19,Out-of-Network,39,1
+PRV100307,Miles-Harris,0461849926,Chiropractic,Facility,NY,10,In-Network,73,1
+PRV100308,Hunt PLC,1411739348,Orthopedics,Group Practice,NC,9,In-Network,24,0
+PRV100309,Heather Ortiz,2087375300,Physical Therapy,Individual,OH,6,In-Network,86,2
+PRV100310,"Davis, Rodriguez and Andrews",7218114374,Cardiology,Group Practice,OH,13,In-Network,31,0
+PRV100311,Marshall-Garcia,2045561100,Psychiatry,Facility,PA,7,In-Network,14,1
+PRV100312,Mary Jackson,5794155216,DME Supplier,Individual,CA,13,In-Network,70,0
+PRV100313,Jesus Houston,7621202169,Pain Management,Individual,FL,9,In-Network,72,1
+PRV100314,Mr. Jeffrey Carr,5902771670,Cardiology,Individual,GA,3,Out-of-Network,58,0
+PRV100315,Matthew Smith,8993588916,Podiatry,Individual,FL,1,In-Network,16,0
+PRV100316,Danielle Reed,6289002877,Podiatry,Individual,NY,21,In-Network,65,0
+PRV100317,Jones Group,5354083866,Physical Therapy,Facility,GA,8,In-Network,79,0
+PRV100318,Miller Group,9717751701,Dermatology,Group Practice,PA,5,Out-of-Network,55,0
+PRV100319,Andrew Dunn,1994883755,DME Supplier,Individual,NC,21,In-Network,105,1
+PRV100320,Velasquez Group,5899757113,Dermatology,Facility,TX,18,In-Network,59,1
+PRV100321,Peterson Ltd,4885102726,Cardiology,Facility,GA,1,Out-of-Network,71,0
+PRV100322,Levi Lopez,6373516091,Dermatology,Individual,IL,19,In-Network,6,2
+PRV100323,Joanna Barrett,8270808697,Podiatry,Individual,TX,19,In-Network,29,0
+PRV100324,Priscilla Kent,9221699586,Home Health,Individual,GA,14,In-Network,136,0
+PRV100325,Petty-Moon,3465472269,Radiology,Group Practice,TX,13,In-Network,40,0
+PRV100326,Nicole Evans,8583339452,Psychiatry,Individual,OH,17,Out-of-Network,34,0
+PRV100327,"Santos, Mullen and Gordon",5158799684,Dermatology,Group Practice,GA,17,Out-of-Network,69,0
+PRV100328,Stokes-Mills,0620034244,DME Supplier,Group Practice,MI,9,In-Network,54,0
+PRV100329,Antonio Mueller,3805719838,Home Health,Individual,NY,9,In-Network,37,0
+PRV100330,Young-Mueller,4066658004,Radiology,Facility,NY,1,In-Network,22,0
+PRV100331,Sean Dalton,7359893347,Orthopedics,Individual,GA,7,In-Network,17,0
+PRV100332,Michael Lopez,2816064842,Radiology,Individual,TX,1,In-Network,13,0
+PRV100333,Silva LLC,0572025909,Dermatology,Group Practice,PA,10,In-Network,28,0
+PRV100334,Elizabeth Tyler,8515832818,Chiropractic,Individual,GA,14,In-Network,69,4
+PRV100335,Joshua Powell,5335554398,Podiatry,Individual,FL,10,In-Network,34,1
+PRV100336,Barajas-Colon,0157399305,Radiology,Group Practice,FL,9,Out-of-Network,93,0
+PRV100337,Robert Wilson,4840858877,Home Health,Individual,MI,1,In-Network,53,0
+PRV100338,Steven Lee,8112880133,Internal Medicine,Individual,GA,7,Out-of-Network,51,1
+PRV100339,Jessica Garcia,8612075011,Home Health,Individual,IL,19,In-Network,65,1
+PRV100340,Robert Grant,9346676650,Chiropractic,Individual,TX,14,In-Network,27,2
+PRV100341,Bryan Smith,9190158144,Physical Therapy,Individual,GA,6,Out-of-Network,38,0
+PRV100342,Diane Mcintosh,6607283268,Pain Management,Individual,NC,7,Out-of-Network,3,2
+PRV100343,Mark Evans,5088210099,Pain Management,Individual,TX,11,In-Network,35,1
+PRV100344,Medina-Arroyo,4353682223,Orthopedics,Group Practice,GA,5,In-Network,26,0
+PRV100345,Dawn Wilson,9087814141,Psychiatry,Individual,NY,15,Out-of-Network,83,1
+PRV100346,Kevin Lynn,5231491357,Radiology,Individual,PA,11,Out-of-Network,74,3
+PRV100347,Luis Torres,9299556205,Psychiatry,Individual,GA,17,Out-of-Network,38,1
+PRV100348,Floyd Ltd,6452577754,Orthopedics,Group Practice,GA,15,In-Network,10,1
+PRV100349,Mr. Matthew Miller,4283411080,Orthopedics,Individual,CA,9,In-Network,90,0
+PRV100350,"Riley, Hammond and Lewis",0848872563,Radiology,Group Practice,TX,15,In-Network,62,0
+PRV100351,Leah Vincent,2788165803,Podiatry,Individual,MI,7,In-Network,27,0
+PRV100352,Renee Mendez,2827229927,Internal Medicine,Individual,PA,16,In-Network,14,0
+PRV100353,Williams-Juarez,3145303856,Cardiology,Group Practice,CA,14,Out-of-Network,53,0
+PRV100354,Jesse Williams,5184498926,Chiropractic,Individual,TX,14,In-Network,42,0
+PRV100355,Holly Valdez,1846386557,Internal Medicine,Individual,NY,21,In-Network,47,1
+PRV100356,Eaton-Smith,2723184322,Cardiology,Facility,TX,1,In-Network,101,0
+PRV100357,Lance Montoya,3651777392,Home Health,Individual,FL,1,Out-of-Network,35,2
+PRV100358,Jennifer Sanchez,2992280920,Cardiology,Individual,FL,1,Out-of-Network,50,1
+PRV100359,Thomas Black,6990413797,Radiology,Individual,CA,14,In-Network,96,0
+PRV100360,Carolyn Greer,9292984257,Home Health,Individual,NY,14,In-Network,66,0
+PRV100361,Andrea Gray,2103886291,Radiology,Individual,OH,1,Out-of-Network,12,0
+PRV100362,Alvarez PLC,9088117298,Psychiatry,Group Practice,FL,1,In-Network,9,1
+PRV100363,Prince Ltd,6865086376,Home Health,Facility,IL,8,In-Network,51,0
+PRV100364,Chapman-Figueroa,9162473149,Podiatry,Group Practice,CA,15,In-Network,52,1
+PRV100365,Jennifer Lopez,0981806356,Pain Management,Individual,OH,9,Out-of-Network,81,0
+PRV100366,Rodriguez-Simmons,9448695946,Physical Therapy,Group Practice,IL,9,In-Network,24,0
+PRV100367,Gutierrez PLC,7258874495,Internal Medicine,Group Practice,OH,10,In-Network,77,0
+PRV100368,"Sanders, Taylor and Shields",1372138658,Home Health,Facility,GA,14,In-Network,82,0
+PRV100369,Melinda Williams,6012796114,Dermatology,Individual,NY,13,In-Network,94,0
+PRV100370,Bobby Johnson,6698490277,Physical Therapy,Individual,IL,8,Out-of-Network,41,0
+PRV100371,Samuel Galvan,8430988392,Podiatry,Individual,NY,11,In-Network,43,0
+PRV100372,"Johnson, Allen and Smith",2146566938,Physical Therapy,Facility,OH,1,In-Network,68,0
+PRV100373,Michael Calhoun,8489554393,Chiropractic,Individual,IL,14,In-Network,18,1
+PRV100374,Jared Smith,2681818451,Physical Therapy,Individual,IL,1,In-Network,48,1
+PRV100375,Tina Walter,9476973577,Internal Medicine,Individual,PA,7,In-Network,49,0
+PRV100376,"Atkins, Olson and Scott",6335658804,DME Supplier,Group Practice,GA,14,In-Network,63,0
+PRV100377,Brandon Nunez,5182755394,Chiropractic,Individual,PA,17,In-Network,35,0
+PRV100378,Valentine Ltd,3733343333,Physical Therapy,Group Practice,MI,8,Out-of-Network,78,1
+PRV100379,Heather Maxwell,1179080759,Chiropractic,Individual,PA,1,In-Network,51,3
+PRV100380,Vasquez-Galloway,9472846392,Internal Medicine,Group Practice,GA,15,In-Network,71,0
+PRV100381,Fox Group,7808562718,Radiology,Group Practice,CA,16,In-Network,66,1
+PRV100382,Stewart-Smith,3691559428,Dermatology,Group Practice,PA,12,Out-of-Network,82,1
+PRV100383,Derrick Mullen,5527636556,Chiropractic,Individual,NC,3,In-Network,7,0
+PRV100384,Hayes-Duncan,9314386632,Podiatry,Facility,FL,22,In-Network,21,2
+PRV100385,"Hernandez, Shaffer and Thompson",7288574489,Dermatology,Group Practice,FL,12,In-Network,64,0
+PRV100386,Ross Ltd,2034717545,Podiatry,Group Practice,MI,3,In-Network,51,0
+PRV100387,Justin Patrick,5061593998,Chiropractic,Individual,OH,15,In-Network,80,1
+PRV100388,Krause LLC,5587716947,Home Health,Facility,MI,11,In-Network,3,0
+PRV100389,Brianna Jackson,5699611253,Radiology,Individual,NC,6,In-Network,28,1
+PRV100390,Matthew Page,9647598762,Dermatology,Individual,IL,18,In-Network,96,1
+PRV100391,Dickerson and Sons,3413261117,Orthopedics,Group Practice,PA,15,In-Network,107,0
+PRV100392,"Brown, Wise and Warren",1149216433,Cardiology,Group Practice,CA,3,In-Network,80,0
+PRV100393,Jessica Martinez,8200557784,Orthopedics,Individual,NC,26,In-Network,86,4
+PRV100394,Brandy Fry,8299796884,Cardiology,Individual,NC,1,In-Network,33,0
+PRV100395,Olson-Perez,1745642400,Home Health,Group Practice,IL,9,In-Network,51,1
+PRV100396,"Ochoa, Charles and Cooper",7807740649,Chiropractic,Facility,GA,4,In-Network,10,2
+PRV100397,Adam Brooks,6866326634,Psychiatry,Individual,TX,1,Out-of-Network,50,0
+PRV100398,Henderson and Sons,8944846312,Radiology,Facility,PA,14,In-Network,11,1
+PRV100399,Roberts Ltd,7974973502,Pain Management,Group Practice,NC,8,In-Network,50,1
+PRV100400,Joseph Lopez,1442703120,Cardiology,Individual,PA,20,In-Network,104,0
+PRV100401,Glenn Collins DDS,5705120461,Orthopedics,Individual,PA,1,Out-of-Network,77,0
+PRV100402,"Harrison, Lee and Skinner",6013673037,Orthopedics,Group Practice,IL,14,In-Network,50,1
+PRV100403,Anna Wade,3764520881,Podiatry,Individual,OH,14,In-Network,28,0
+PRV100404,Olson-Evans,5031365024,DME Supplier,Group Practice,TX,9,Out-of-Network,54,0
+PRV100405,Jennifer Sanchez,0979251327,DME Supplier,Individual,NY,19,In-Network,46,1
+PRV100406,Parks LLC,0052812735,Physical Therapy,Group Practice,NY,15,In-Network,3,1
+PRV100407,"Kramer, Sherman and Trujillo",7306524077,Podiatry,Group Practice,GA,11,In-Network,41,0
+PRV100408,Kimberly Henry,9285574982,Radiology,Individual,MI,7,In-Network,48,0
+PRV100409,Schmidt Group,4485708620,Cardiology,Group Practice,NC,5,Out-of-Network,50,0
+PRV100410,"Vincent, Parsons and Allen",1863878294,Chiropractic,Group Practice,NC,1,In-Network,3,0
+PRV100411,Martin Rodriguez,8102203173,Radiology,Individual,TX,11,Out-of-Network,79,0
+PRV100412,Kenneth Huff,7899405391,Physical Therapy,Individual,OH,20,In-Network,48,0
+PRV100413,Conrad and Sons,7170586509,Cardiology,Group Practice,GA,14,In-Network,60,0
+PRV100414,Andrew Jones,4138113863,Podiatry,Individual,NY,24,Out-of-Network,46,1
+PRV100415,Matthew Hudson,2886195761,Orthopedics,Individual,IL,11,In-Network,28,0
+PRV100416,Sparks PLC,6852897558,Psychiatry,Group Practice,NC,22,Out-of-Network,83,0
+PRV100417,Erika Watson PhD,6593983684,DME Supplier,Individual,MI,1,In-Network,27,1
+PRV100418,Nixon-West,6004908240,Psychiatry,Group Practice,GA,2,In-Network,122,0
+PRV100419,Joyce-Lewis,5048889921,Podiatry,Group Practice,MI,1,In-Network,37,3
+PRV100420,Henry Taylor,5933441969,Psychiatry,Individual,PA,28,In-Network,3,0
+PRV100421,Navarro Ltd,5727919409,Podiatry,Group Practice,NC,10,In-Network,70,0
+PRV100422,Richard Weeks,5566139060,Orthopedics,Individual,OH,25,In-Network,51,0
+PRV100423,Warren-Flores,9258320679,Orthopedics,Group Practice,NY,17,In-Network,26,0
+PRV100424,Ann Reynolds,6225179086,Physical Therapy,Individual,NY,5,In-Network,47,0
+PRV100425,James Hamilton,2278376938,Psychiatry,Individual,CA,1,In-Network,114,3
+PRV100426,"Shea, Warren and Allen",4659116655,Podiatry,Group Practice,MI,1,In-Network,36,0
+PRV100427,Gregory Rios,4259792703,Podiatry,Individual,FL,14,In-Network,20,1
+PRV100428,James Todd,1103924051,Cardiology,Individual,NY,1,Out-of-Network,56,3
+PRV100429,Cole-Johnson,3833884879,Podiatry,Group Practice,NC,5,In-Network,29,1
+PRV100430,Brenda Hale,0698042043,Orthopedics,Individual,IL,1,In-Network,41,2
+PRV100431,Lisa Brown,0164510463,DME Supplier,Individual,IL,14,In-Network,33,0
+PRV100432,Romero-Mckinney,5798123878,Orthopedics,Facility,CA,16,Out-of-Network,45,0
+PRV100433,"Smith, Wright and Moreno",5762055543,Cardiology,Group Practice,OH,1,In-Network,41,0
+PRV100434,"Hill, Brown and Scott",6084325621,Cardiology,Group Practice,PA,13,In-Network,43,2
+PRV100435,Kelly Gregory,3639264957,Pain Management,Individual,OH,11,In-Network,47,2
+PRV100436,"Anderson, Delgado and Carpenter",3248262925,Internal Medicine,Group Practice,MI,23,In-Network,15,1
+PRV100437,Grant Ltd,1252056647,Pain Management,Facility,OH,20,In-Network,17,2
+PRV100438,"Peck, Shannon and Mahoney",4231220994,Internal Medicine,Facility,TX,5,In-Network,43,0
+PRV100439,Lisa Carlson,3051728975,DME Supplier,Individual,OH,12,In-Network,45,0
+PRV100440,James Wells,2330604633,Podiatry,Individual,FL,17,In-Network,62,2
+PRV100441,Andrea Ho,7975736609,Chiropractic,Individual,NC,11,In-Network,45,1
+PRV100442,Jamie Edwards,9998808177,Physical Therapy,Individual,TX,1,In-Network,65,0
+PRV100443,Amanda Forbes,8860868034,Home Health,Individual,OH,13,In-Network,50,2
+PRV100444,Stephen Ayala,4726490827,Radiology,Individual,NC,10,In-Network,26,1
+PRV100445,Jocelyn Sharp,1298266570,Radiology,Individual,PA,9,Out-of-Network,3,1
+PRV100446,Chavez Ltd,3714521117,Pain Management,Group Practice,TX,1,In-Network,21,0
+PRV100447,Angela Zimmerman,8926860259,Orthopedics,Individual,NC,1,In-Network,42,1
+PRV100448,Shari Martin,2206447421,Physical Therapy,Individual,CA,3,In-Network,18,0
+PRV100449,Horne Inc,9407778097,Dermatology,Facility,NC,14,In-Network,51,0
+PRV100450,Kevin Alvarez,6719903849,Physical Therapy,Individual,IL,9,In-Network,3,0
+PRV100451,"Grant, Bryan and Williams",2050209945,Chiropractic,Group Practice,TX,7,In-Network,84,0
+PRV100452,Amber Butler,2249998279,Pain Management,Individual,FL,2,In-Network,41,0
+PRV100453,Huynh-Davis,4556168147,Home Health,Facility,OH,13,In-Network,28,0
+PRV100454,Michael Hill,8683390198,Physical Therapy,Individual,NY,19,In-Network,3,0
+PRV100455,Webb Ltd,9469548995,Physical Therapy,Group Practice,MI,7,In-Network,14,2
+PRV100456,Mendez Group,8772934301,Dermatology,Group Practice,IL,9,In-Network,11,0
+PRV100457,Mario Wilson,3966055830,Home Health,Individual,IL,11,In-Network,37,0
+PRV100458,Melissa King,1448850155,Cardiology,Individual,MI,8,Out-of-Network,94,0
+PRV100459,Keith Choi,2355770272,Dermatology,Individual,NC,7,Out-of-Network,25,1
+PRV100460,"Murray, Grimes and Huang",7608495880,Radiology,Group Practice,OH,9,In-Network,68,1
+PRV100461,Michael Marsh,5124056829,Home Health,Individual,GA,15,In-Network,77,1
+PRV100462,"Price, Larson and Hancock",4504617357,Orthopedics,Group Practice,IL,12,In-Network,77,0
+PRV100463,Robinson-Turner,1503178078,Home Health,Group Practice,TX,22,In-Network,22,0
+PRV100464,Gerald Webb,8452182307,Home Health,Individual,CA,10,In-Network,34,0
+PRV100465,Sean Wilson,4091570184,Cardiology,Individual,NY,1,In-Network,3,2
+PRV100466,Lane LLC,3533448571,Orthopedics,Group Practice,CA,17,In-Network,61,2
+PRV100467,Christopher Wilson,9881385854,Pain Management,Individual,NY,13,In-Network,63,0
+PRV100468,Harding LLC,9321495870,Pain Management,Facility,MI,1,In-Network,33,1
+PRV100469,John Lowe,1601662997,Physical Therapy,Individual,FL,6,In-Network,47,1
+PRV100470,"Kelly, Cook and Gonzalez",8179217174,Internal Medicine,Group Practice,GA,11,In-Network,3,1
+PRV100471,"Newman, Miranda and Ruiz",3294562557,Radiology,Group Practice,IL,11,In-Network,3,0
+PRV100472,Johnson-Alvarez,5772459928,Radiology,Facility,OH,16,Out-of-Network,35,0
+PRV100473,Sullivan Ltd,1581487696,Internal Medicine,Group Practice,NY,10,In-Network,23,1
+PRV100474,David Moore,7615396695,Orthopedics,Individual,OH,6,In-Network,42,0
+PRV100475,"Benson, Thompson and Caldwell",9719975817,Podiatry,Group Practice,NC,6,In-Network,7,0
+PRV100476,Tyler Jones,1965701329,Physical Therapy,Individual,NY,3,In-Network,13,1
+PRV100477,"Pacheco, Sherman and Guerrero",7846997335,Orthopedics,Group Practice,IL,17,In-Network,71,1
+PRV100478,Hudson-Gentry,4651909862,Chiropractic,Group Practice,NY,10,In-Network,41,0
+PRV100479,Brown-Santana,0085140369,Dermatology,Group Practice,CA,13,In-Network,73,1
+PRV100480,Garrett-Joseph,6668327238,DME Supplier,Group Practice,NY,9,Out-of-Network,9,1
+PRV100481,Tim Larsen,2422010276,Chiropractic,Individual,FL,18,In-Network,9,0
+PRV100482,Miller Ltd,6796927868,Orthopedics,Facility,FL,10,In-Network,84,0
+PRV100483,Cruz-Perez,6909738468,Physical Therapy,Facility,TX,9,In-Network,50,0
+PRV100484,Amanda Johnson,7519712847,Pain Management,Individual,OH,13,Out-of-Network,64,1
+PRV100485,Kelly Bishop,3718949058,Home Health,Individual,IL,16,In-Network,43,0
+PRV100486,Harrison PLC,7956544209,Orthopedics,Group Practice,NC,12,In-Network,27,0
+PRV100487,"Torres, Glover and Green",7929049047,Physical Therapy,Group Practice,NC,20,In-Network,31,0
+PRV100488,Jonathan York,4429444019,Podiatry,Individual,OH,3,In-Network,22,1
+PRV100489,Kevin Hernandez,7524372805,Podiatry,Individual,GA,22,In-Network,71,1
+PRV100490,Coffey PLC,2766372395,Orthopedics,Group Practice,MI,11,In-Network,22,0
+PRV100491,Dennis Weiss,0276747836,DME Supplier,Individual,NC,10,In-Network,45,0
+PRV100492,Jeanette Baker,8604765801,Radiology,Individual,CA,14,In-Network,40,0
+PRV100493,Marcia Blanchard,6945441496,Home Health,Individual,TX,21,In-Network,99,0
+PRV100494,Mejia-Curry,9385258001,Dermatology,Facility,PA,8,In-Network,42,0
+PRV100495,Jenkins PLC,1753443009,Home Health,Group Practice,OH,3,In-Network,77,0
+PRV100496,Brown PLC,3911192692,Internal Medicine,Facility,CA,1,Out-of-Network,12,0
+PRV100497,Melissa King,7174654214,Cardiology,Individual,IL,5,In-Network,47,0
+PRV100498,Janet Cook,0442717396,Home Health,Individual,TX,16,Out-of-Network,61,0
+PRV100499,Johnathan Thomas,6391741011,Chiropractic,Individual,OH,18,Out-of-Network,113,0
+PRV100500,"Luna, Waters and Smith",7200642569,Home Health,Facility,TX,10,In-Network,57,2
+PRV100501,Robertson Group,7661830671,Pain Management,Group Practice,NC,8,In-Network,90,0
+PRV100502,Taylor Howard,4601585174,DME Supplier,Individual,NC,6,In-Network,110,3
+PRV100503,"Harris, Spencer and Ponce",3461571732,Orthopedics,Group Practice,FL,12,In-Network,18,1
+PRV100504,Lee Ltd,9376184787,Home Health,Facility,GA,16,Out-of-Network,3,0
+PRV100505,Johnson Inc,5061387829,Chiropractic,Group Practice,NC,1,In-Network,27,1
+PRV100506,Benjamin Moss,7079032020,Physical Therapy,Individual,NC,13,In-Network,90,1
+PRV100507,Hoover-Davis,9291117993,Psychiatry,Group Practice,GA,5,Out-of-Network,81,0
+PRV100508,Brock Group,5651982530,Psychiatry,Facility,PA,19,In-Network,21,0
+PRV100509,"Thompson, Brown and Hill",6258273902,Chiropractic,Group Practice,CA,6,In-Network,86,1
+PRV100510,Ryan Salazar,2071002194,Pain Management,Individual,PA,3,In-Network,27,0
+PRV100511,Robert Barton,2324876329,Dermatology,Individual,NC,17,In-Network,57,0
+PRV100512,Linda Love,9145608331,Orthopedics,Individual,GA,21,In-Network,43,2
+PRV100513,Dr. Lisa Huffman,8837340312,DME Supplier,Individual,TX,1,In-Network,26,0
+PRV100514,"Anthony, Pruitt and Jimenez",2005436459,Radiology,Group Practice,CA,13,In-Network,27,0
+PRV100515,Olivia Williams,0822078113,Psychiatry,Individual,OH,25,In-Network,57,0
+PRV100516,"Wallace, Riley and Barnes",5315313636,Psychiatry,Group Practice,CA,5,In-Network,49,0
+PRV100517,Jones PLC,7062397265,Dermatology,Group Practice,MI,12,In-Network,60,1
+PRV100518,Nathan Chen,4352090421,Internal Medicine,Individual,MI,16,In-Network,54,0
+PRV100519,Judy Jackson,5349292983,Radiology,Individual,GA,9,In-Network,59,0
+PRV100520,Jenkins PLC,7397740633,Internal Medicine,Group Practice,NY,18,In-Network,24,1
+PRV100521,Kevin Snow,9290600780,DME Supplier,Individual,PA,10,In-Network,42,0
+PRV100522,James Pacheco,1773180632,Home Health,Individual,NC,12,In-Network,55,0
+PRV100523,David Duarte,0742799077,Chiropractic,Individual,NC,5,In-Network,31,0
+PRV100524,Sawyer Group,2570165804,Internal Medicine,Group Practice,NY,1,Out-of-Network,38,3
+PRV100525,Derrick Shah,8931950850,Orthopedics,Individual,MI,19,In-Network,79,0
+PRV100526,Jacob Harvey,5528183253,Pain Management,Individual,OH,13,In-Network,80,1
+PRV100527,"Wilson, Mendoza and Crosby",9335548640,Radiology,Group Practice,NC,23,In-Network,10,0
+PRV100528,Gregory Tucker,8178847951,Physical Therapy,Individual,TX,14,In-Network,64,1
+PRV100529,Stephen Miller,6241124127,Chiropractic,Individual,IL,14,In-Network,19,0
+PRV100530,Dan Crane,0468275670,Cardiology,Individual,FL,14,In-Network,7,0
+PRV100531,Arthur Wiggins,3856955798,Orthopedics,Individual,MI,15,In-Network,16,2
+PRV100532,"Wallace, Torres and Anderson",4243754025,Internal Medicine,Group Practice,MI,1,In-Network,43,0
+PRV100533,Bryant-Jackson,2842222310,Dermatology,Facility,CA,14,In-Network,39,0
+PRV100534,Andrews-Alexander,5238055257,Cardiology,Group Practice,CA,4,In-Network,85,0
+PRV100535,Carla Turner,0672752088,Radiology,Individual,CA,2,In-Network,50,0
+PRV100536,Holland-Phillips,4929751702,Chiropractic,Group Practice,FL,17,Out-of-Network,39,2
+PRV100537,"Pierce, Parker and Morales",3751509398,Radiology,Group Practice,OH,11,Out-of-Network,56,4
+PRV100538,Timothy Ramirez,0187186375,DME Supplier,Individual,OH,15,In-Network,88,0
+PRV100539,Kayla Brown,5626565045,Dermatology,Individual,NC,1,Out-of-Network,68,0
+PRV100540,Parker-Griffin,8137674266,Radiology,Facility,NY,7,In-Network,29,2
+PRV100541,Kevin Miller,3478519610,Radiology,Individual,MI,5,In-Network,9,1
+PRV100542,Fowler-Nelson,2879232648,Pain Management,Facility,GA,8,Out-of-Network,44,0
+PRV100543,Williams-Mckenzie,9478730024,Cardiology,Group Practice,IL,16,In-Network,61,1
+PRV100544,Blanchard-Flowers,7146273014,DME Supplier,Facility,FL,1,In-Network,94,1
+PRV100545,Wesley George MD,7964715890,Physical Therapy,Individual,OH,20,In-Network,7,0
+PRV100546,Martin-Brown,5725204565,Dermatology,Facility,PA,11,Out-of-Network,46,0
+PRV100547,Eddie Fowler,1832192855,DME Supplier,Individual,OH,8,In-Network,55,1
+PRV100548,Melinda Turner,5189520284,Internal Medicine,Individual,OH,19,In-Network,3,2
+PRV100549,Maxwell-Jenkins,2132833898,Podiatry,Group Practice,OH,10,In-Network,64,2
+PRV100550,Michelle Park,1671120754,Home Health,Individual,IL,22,In-Network,63,0
+PRV100551,Brenda Ramos,9852401322,Chiropractic,Individual,NC,5,In-Network,65,0
+PRV100552,"Perez, Martinez and Anderson",1611076031,Pain Management,Facility,NC,6,In-Network,3,1
+PRV100553,Mcguire PLC,9071401401,DME Supplier,Group Practice,NC,16,In-Network,52,0
+PRV100554,Tamara Harris,3250124955,Psychiatry,Individual,PA,17,In-Network,3,0
+PRV100555,Wyatt Ltd,9389119083,DME Supplier,Facility,MI,10,In-Network,60,0
+PRV100556,"Lee, Campbell and Winters",8013875927,Dermatology,Group Practice,NC,7,In-Network,26,0
+PRV100557,"Rosario, White and Kelly",6638361517,Psychiatry,Facility,NY,20,In-Network,62,1
+PRV100558,Stone Group,5480157164,Podiatry,Facility,NY,27,In-Network,48,1
+PRV100559,Noah Mcdaniel,7386463175,Home Health,Individual,GA,10,In-Network,53,1
+PRV100560,Zachary Vasquez,1678112669,Cardiology,Individual,GA,17,Out-of-Network,3,0
+PRV100561,Figueroa and Sons,1535396136,Internal Medicine,Group Practice,PA,11,In-Network,37,2
+PRV100562,"Porter, Hubbard and Miranda",9465796784,Podiatry,Facility,NC,8,In-Network,6,1
+PRV100563,Tate Inc,1477320101,Podiatry,Group Practice,GA,15,Out-of-Network,32,0
+PRV100564,Mr. Christopher Jacobs MD,4991187734,Dermatology,Individual,FL,12,In-Network,44,0
+PRV100565,Katherine Green,5880061675,Radiology,Individual,TX,19,In-Network,3,0
+PRV100566,Ramos-Johnson,2842762467,Pain Management,Group Practice,MI,13,In-Network,40,0
+PRV100567,Laura Henry,8897782806,Home Health,Individual,PA,2,In-Network,19,2
+PRV100568,Kevin Gray,5450090255,Physical Therapy,Individual,NC,5,In-Network,3,1
+PRV100569,"Silva, Hubbard and Garrett",6165565033,Physical Therapy,Group Practice,MI,13,In-Network,63,0
+PRV100570,Erik Miller,1415208507,Radiology,Individual,TX,9,In-Network,47,1
+PRV100571,Jenny Robertson,6407905696,Podiatry,Individual,FL,16,In-Network,46,0
+PRV100572,Brent Freeman,3578529456,Dermatology,Individual,FL,21,In-Network,65,0
+PRV100573,Crawford Inc,8344049639,Physical Therapy,Group Practice,NC,10,In-Network,46,0
+PRV100574,Anna Richard,1954198763,Orthopedics,Individual,PA,2,In-Network,71,0
+PRV100575,Billy Colon,8468536649,Home Health,Individual,GA,17,Out-of-Network,3,0
+PRV100576,"Chavez, Hines and White",0829737489,Chiropractic,Facility,CA,8,In-Network,7,0
+PRV100577,Susan Michael,0835723246,Psychiatry,Individual,MI,12,In-Network,62,0
+PRV100578,Scott Pruitt,3644249363,Dermatology,Individual,PA,15,In-Network,63,2
+PRV100579,Corey Sanchez,4778660324,Chiropractic,Individual,NC,7,In-Network,14,0
+PRV100580,David Lara,8207001594,DME Supplier,Individual,TX,1,In-Network,3,1
+PRV100581,Stephanie Russell,5162319818,Home Health,Individual,CA,1,In-Network,29,0
+PRV100582,"Calderon, Herring and Huynh",4713915596,Cardiology,Group Practice,OH,20,Out-of-Network,71,0
+PRV100583,"Manning, Walls and Robinson",1234764907,Cardiology,Facility,CA,13,Out-of-Network,64,1
+PRV100584,Melissa Rodriguez,8673425754,Dermatology,Individual,CA,17,In-Network,91,0
+PRV100585,Brewer PLC,0034864518,Chiropractic,Group Practice,CA,18,In-Network,3,0
+PRV100586,Mathews Group,0644134327,Radiology,Facility,FL,19,In-Network,52,2
+PRV100587,"Stewart, Burnett and Newman",0417765612,Podiatry,Group Practice,OH,19,In-Network,35,1
+PRV100588,"Green, Jones and Fisher",8570027206,Internal Medicine,Facility,TX,3,In-Network,90,1
+PRV100589,Eric Johnston,1238296577,Psychiatry,Individual,TX,10,In-Network,106,0
+PRV100590,Brandi Thompson,9543165266,Orthopedics,Individual,PA,13,In-Network,50,0
+PRV100591,Stacey Walker,0893173420,Psychiatry,Individual,GA,27,In-Network,54,0
+PRV100592,Jeffrey Green,1529108677,Pain Management,Individual,NY,23,In-Network,66,0
+PRV100593,Walker and Sons,3447626393,DME Supplier,Group Practice,GA,2,Out-of-Network,28,0
+PRV100594,Acosta-Lopez,2620443973,Home Health,Group Practice,FL,11,Out-of-Network,3,1
+PRV100595,Michael Ellis,0725636694,Pain Management,Individual,FL,9,In-Network,7,0
+PRV100596,Davis Inc,0537599004,Physical Therapy,Facility,IL,19,Out-of-Network,110,1
+PRV100597,"Harvey, Turner and Foster",5280924287,Dermatology,Group Practice,IL,6,In-Network,3,3
+PRV100598,Sherry Anderson,5862415027,Chiropractic,Individual,NY,10,Out-of-Network,35,0
+PRV100599,Sandy Adkins,6449485625,Radiology,Individual,IL,16,In-Network,49,1
