@@ -526,7 +526,7 @@ def generate_audit_pdf(scored: pd.DataFrame, threshold: float) -> bytes:
         pdf.cell(widths[5], 6.5, str(row["risk_level"]), border=1)
         pdf.ln()
 
-    return bytes(pdf.output())
+    return pdf.output(dest="S").encode("latin-1")
 
 
 # =====================================================================
